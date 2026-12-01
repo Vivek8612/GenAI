@@ -1,0 +1,13 @@
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/Gen[[:space:]]AI[[:space:]]for[[:space:]]product[[:space:]]owners/Generative[[:space:]]AI[[:space:]]for[[:space:]]product[[:space:]]owners.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/Guardrails/Guardrails_basic.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/Introdution_to_GenAI_Training.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/LLMOps/Why_MLOps_are_needed.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/Langchain/Langchain[[:space:]]Documentation.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/Prompt/Prompt[[:space:]]engineering[[:space:]]basics.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/RAG/Code[[:space:]]block-[[:space:]]RAG[[:space:]]presentation[[:space:]]Design.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/RAG/RAG_Chunks_VectorDB.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Code[[:space:]]Walkthroughs/Structured[[:space:]]Data/CSV[[:space:]]and[[:space:]]Tabular[[:space:]]Data.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Gen[[:space:]]AI[[:space:]]Primer/Overview[[:space:]]&[[:space:]]Fundamentals[[:space:]]of[[:space:]]Gen[[:space:]]AI.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Gen[[:space:]]AI[[:space:]]Primer/Prompt[[:space:]]engineering.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Gen[[:space:]]AI[[:space:]]Primer/Querying[[:space:]]structured[[:space:]]data,[[:space:]]chatbots.mp4 filter=lfs diff=lfs merge=lfs -text
+/Gen_AI_Traning/Gen[[:space:]]AI[[:space:]]Primer/RAG[[:space:]]Approach.mp4 filter=lfs diff=lfs merge=lfs -text
