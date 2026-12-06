@@ -1,0 +1,4 @@
+# Core agent runs on the Python standard library. Install these for live use:
+openai>=1.40          # Azure OpenAI / OpenAI client
+mcp>=1.2              # only for mcp_server.py
+azure-identity>=1.17  # optional: keyless auth with managed identity
