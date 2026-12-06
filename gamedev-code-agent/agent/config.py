@@ -1,5 +1,7 @@
-"""Central configuration. Values come from environment variables so nothing secret lives in code."""
+"""Central configuration. Values come from environment variables so secrets do not live in code."""
+# OS reads environment variables and converts relative paths to absolute paths.
 import os
+# Dataclasses and field provide a concise typed configuration class with tuple factories.
 from dataclasses import dataclass, field
 
 
