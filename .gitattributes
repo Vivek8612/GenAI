@@ -11,3 +11,4 @@
 /Gen_AI_Traning/Gen[[:space:]]AI[[:space:]]Primer/Prompt[[:space:]]engineering.mp4 filter=lfs diff=lfs merge=lfs -text
 /Gen_AI_Traning/Gen[[:space:]]AI[[:space:]]Primer/Querying[[:space:]]structured[[:space:]]data,[[:space:]]chatbots.mp4 filter=lfs diff=lfs merge=lfs -text
 /Gen_AI_Traning/Gen[[:space:]]AI[[:space:]]Primer/RAG[[:space:]]Approach.mp4 filter=lfs diff=lfs merge=lfs -text
+ML[[:space:]]AI[[:space:]]Learning[[:space:]]images.docx filter=lfs diff=lfs merge=lfs -text
