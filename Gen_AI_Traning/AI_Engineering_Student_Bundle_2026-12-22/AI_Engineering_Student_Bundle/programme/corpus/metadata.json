@@ -1,0 +1,746 @@
+[
+  {
+    "source": "returns-policy.md",
+    "title": "Returns and Refunds Policy",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "shipping-policy.md",
+    "title": "Shipping and Delivery Policy",
+    "document_type": "policy",
+    "department": "Logistics",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "warranty-policy.md",
+    "title": "Product Warranty Policy",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "data-protection.md",
+    "title": "Customer Data Protection Standard",
+    "document_type": "policy",
+    "department": "Legal",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "escalation-procedure.md",
+    "title": "Support Escalation Procedure",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "leave-policy-uk.md",
+    "title": "Annual Leave Policy, United Kingdom",
+    "document_type": "policy",
+    "department": "People",
+    "country": "UK",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "leave-policy-de.md",
+    "title": "Annual Leave Policy, Germany",
+    "document_type": "policy",
+    "department": "People",
+    "country": "DE",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "expenses-policy.md",
+    "title": "Expenses Policy",
+    "document_type": "policy",
+    "department": "Finance",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "travel-policy.md",
+    "title": "Business Travel Policy",
+    "document_type": "policy",
+    "department": "Finance",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "wfh-policy.md",
+    "title": "Working From Home Policy",
+    "document_type": "policy",
+    "department": "People",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "security-standard.md",
+    "title": "Information Security Standard",
+    "document_type": "policy",
+    "department": "Security",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "procurement-policy.md",
+    "title": "Procurement Policy",
+    "document_type": "policy",
+    "department": "Finance",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "onboarding-guide.md",
+    "title": "New Starter Onboarding Guide",
+    "document_type": "policy",
+    "department": "People",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "benefits-summary.md",
+    "title": "Employee Benefits Summary",
+    "document_type": "policy",
+    "department": "People",
+    "country": "UK",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "accessibility-standard.md",
+    "title": "Accessibility Standard",
+    "document_type": "policy",
+    "department": "Engineering",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "incident-response.md",
+    "title": "Service Incident Response",
+    "document_type": "policy",
+    "department": "Engineering",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "pricing-policy.md",
+    "title": "Pricing and Discount Policy",
+    "document_type": "policy",
+    "department": "Sales",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "subscription-terms.md",
+    "title": "Subscription Terms",
+    "document_type": "policy",
+    "department": "Legal",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "supplier-code.md",
+    "title": "Supplier Code of Conduct",
+    "document_type": "policy",
+    "department": "Legal",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "complaints-procedure.md",
+    "title": "Customer Complaints Procedure",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "faq-orders.txt",
+    "title": "Orders FAQ",
+    "document_type": "faq",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "faq-account.txt",
+    "title": "Account FAQ",
+    "document_type": "faq",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "faq-payments.txt",
+    "title": "Payments FAQ",
+    "document_type": "faq",
+    "department": "Finance",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "faq-it-support.txt",
+    "title": "IT Support FAQ",
+    "document_type": "faq",
+    "department": "Engineering",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "faq-hr.txt",
+    "title": "People FAQ",
+    "document_type": "faq",
+    "department": "People",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "shared"
+  },
+  {
+    "source": "comp-bands.md",
+    "title": "Compensation Bands 2026",
+    "document_type": "policy",
+    "department": "People",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "restricted",
+    "tenant": "shared"
+  },
+  {
+    "source": "redundancy-plan.md",
+    "title": "Restructuring and Redundancy Plan",
+    "document_type": "policy",
+    "department": "People",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "restricted",
+    "tenant": "shared"
+  },
+  {
+    "source": "acme--returns-policy.md",
+    "title": "Returns and Refunds Policy (Acme Retail)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "acme"
+  },
+  {
+    "source": "acme--shipping-policy.md",
+    "title": "Shipping and Delivery Policy (Acme Retail)",
+    "document_type": "policy",
+    "department": "Logistics",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "acme"
+  },
+  {
+    "source": "acme--warranty-policy.md",
+    "title": "Product Warranty Policy (Acme Retail)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "acme"
+  },
+  {
+    "source": "acme--escalation-procedure.md",
+    "title": "Support Escalation Procedure (Acme Retail)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "acme"
+  },
+  {
+    "source": "acme--complaints-procedure.md",
+    "title": "Customer Complaints Procedure (Acme Retail)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "acme"
+  },
+  {
+    "source": "acme--subscription-terms.md",
+    "title": "Subscription Terms (Acme Retail)",
+    "document_type": "policy",
+    "department": "Legal",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "acme"
+  },
+  {
+    "source": "borealis--returns-policy.md",
+    "title": "Returns and Refunds Policy (Borealis Nordic)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "borealis"
+  },
+  {
+    "source": "borealis--shipping-policy.md",
+    "title": "Shipping and Delivery Policy (Borealis Nordic)",
+    "document_type": "policy",
+    "department": "Logistics",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "borealis"
+  },
+  {
+    "source": "borealis--warranty-policy.md",
+    "title": "Product Warranty Policy (Borealis Nordic)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "borealis"
+  },
+  {
+    "source": "borealis--escalation-procedure.md",
+    "title": "Support Escalation Procedure (Borealis Nordic)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "borealis"
+  },
+  {
+    "source": "borealis--complaints-procedure.md",
+    "title": "Customer Complaints Procedure (Borealis Nordic)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "borealis"
+  },
+  {
+    "source": "borealis--subscription-terms.md",
+    "title": "Subscription Terms (Borealis Nordic)",
+    "document_type": "policy",
+    "department": "Legal",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "borealis"
+  },
+  {
+    "source": "cobalt--returns-policy.md",
+    "title": "Returns and Refunds Policy (Cobalt Industrial)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "cobalt"
+  },
+  {
+    "source": "cobalt--shipping-policy.md",
+    "title": "Shipping and Delivery Policy (Cobalt Industrial)",
+    "document_type": "policy",
+    "department": "Logistics",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "cobalt"
+  },
+  {
+    "source": "cobalt--warranty-policy.md",
+    "title": "Product Warranty Policy (Cobalt Industrial)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "cobalt"
+  },
+  {
+    "source": "cobalt--escalation-procedure.md",
+    "title": "Support Escalation Procedure (Cobalt Industrial)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "cobalt"
+  },
+  {
+    "source": "cobalt--complaints-procedure.md",
+    "title": "Customer Complaints Procedure (Cobalt Industrial)",
+    "document_type": "policy",
+    "department": "Customer Service",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "cobalt"
+  },
+  {
+    "source": "cobalt--subscription-terms.md",
+    "title": "Subscription Terms (Cobalt Industrial)",
+    "document_type": "policy",
+    "department": "Legal",
+    "country": "GLOBAL",
+    "allowed_roles": [
+      "employee",
+      "support",
+      "manager",
+      "admin"
+    ],
+    "effective_date": "2026-01-01",
+    "version": "1.0",
+    "confidentiality": "internal",
+    "tenant": "cobalt"
+  }
+]

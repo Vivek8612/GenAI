@@ -1,0 +1,19 @@
+ESCALATION MATRIX (draft, do not circulate)
+
+sec 1 -- when to escalate
+   * remedy exceeds your limit
+   * customer disputes twice
+   * legal threat or injury alleged
+
+SECTION TWO: response times
+   manager responds within 1 working day
+   head of service within 3 working days
+
+3. review dates
+   last reviewed 03/04/2026
+   previous review 2025-11-12
+   next review Apr 3 2027
+   (note: 03/04/2026 is 3 April 2026, not 4 March)
+
+APPENDIX a - contacts
+   see the internal directory

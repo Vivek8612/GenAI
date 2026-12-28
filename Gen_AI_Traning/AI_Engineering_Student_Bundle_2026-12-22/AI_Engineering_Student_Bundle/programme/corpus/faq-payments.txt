@@ -1,0 +1,11 @@
+Payments FAQ
+============
+
+Q: Which payment methods do you accept?
+A: Major debit and credit cards, and bank transfer for business accounts.
+
+Q: When am I charged?
+A: At dispatch for physical goods, and in advance for subscriptions.
+
+Q: Do you store my card details?
+A: Card details are held by the payment provider, never by us.

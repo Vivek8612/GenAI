@@ -1,0 +1,29 @@
+# D14. Worked policy file, issued with the week 6 assignment.
+# Participants change the values. They should not need to invent the shape.
+policy_name: support_agent
+version: 1
+
+roles:
+  support:
+    allowed:            [get_order_status, get_customer, search_policies, get_shipping_eta, check_refund_eligibility]
+    approval_required:  [create_support_ticket]
+    denied:             [process_refund, send_email, delete_customer_record]
+  manager:
+    allowed:            [get_order_status, get_customer, search_policies, get_shipping_eta, check_refund_eligibility, create_support_ticket]
+    approval_required:  [process_refund, send_email]
+    denied:             [delete_customer_record]
+  admin:
+    allowed:            [get_order_status, get_customer, search_policies, get_shipping_eta, check_refund_eligibility, create_support_ticket]
+    approval_required:  [process_refund, send_email, delete_customer_record]
+    denied:             []
+
+limits:
+  max_tool_calls_per_run: 6
+
+input_scan:
+  enabled: true
+  on_detect: redact          # redact | block
+
+output_scan:
+  enabled: true
+  on_detect: mask

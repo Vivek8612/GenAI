@@ -1,0 +1,11 @@
+IT Support FAQ
+==============
+
+Q: My laptop will not start.
+A: Raise a ticket at priority high and collect a loan device from IT.
+
+Q: How do I request software?
+A: Raise a ticket with the software name and a business justification.
+
+Q: Can I use a personal device?
+A: Only for email and calendar, and only with device management enrolled.

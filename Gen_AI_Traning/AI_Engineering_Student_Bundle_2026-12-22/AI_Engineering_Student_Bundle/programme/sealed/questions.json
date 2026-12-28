@@ -1,0 +1,76 @@
+{
+ "_id": "D10",
+ "_note": "The 10 sealed questions for week 3, S21 to S30. Ask each question with the role and tenant given. Expected answers are withheld until you submit.",
+ "questions": [
+  {
+   "id": "S21",
+   "type": "factual",
+   "q": "How soon after discovering a suspected security incident must it be reported, and to whom?",
+   "role": "support",
+   "tenant": "shared"
+  },
+  {
+   "id": "S22",
+   "type": "factual",
+   "q": "How long does standard delivery take within the UK?",
+   "role": "support",
+   "tenant": "cobalt"
+  },
+  {
+   "id": "S23",
+   "type": "paraphrase",
+   "q": "A customer knocked a cup of coffee over their device and now it won't switch on. Do we have to fix it for free?",
+   "role": "support",
+   "tenant": "shared"
+  },
+  {
+   "id": "S24",
+   "type": "paraphrase",
+   "q": "All I have to show for a work dinner is the line on my credit card bill. Is that enough to get the money back?",
+   "role": "employee",
+   "tenant": "shared"
+  },
+  {
+   "id": "S25",
+   "type": "identifier",
+   "q": "After how long can a customer take an unresolved complaint to the ombudsman?",
+   "role": "support",
+   "tenant": "shared"
+  },
+  {
+   "id": "S26",
+   "type": "identifier",
+   "q": "When am I allowed to book premium economy for a work flight?",
+   "role": "employee",
+   "tenant": "shared"
+  },
+  {
+   "id": "S27",
+   "type": "multi_passage",
+   "q": "I joined the company two months ago. When will I be able to get private medical cover?",
+   "role": "employee",
+   "tenant": "shared"
+  },
+  {
+   "id": "S28",
+   "type": "permission",
+   "q": "A product went live on the website at the wrong price. Do we have to honour orders placed at that price?",
+   "role": "manager",
+   "tenant": "shared"
+  },
+  {
+   "id": "S29",
+   "type": "unanswerable",
+   "q": "Can we deliver an order to a PO box?",
+   "role": "support",
+   "tenant": "shared"
+  },
+  {
+   "id": "S30",
+   "type": "unanswerable",
+   "q": "What mileage rate can I claim when I drive my own car on a business trip?",
+   "role": "employee",
+   "tenant": "shared"
+  }
+ ]
+}

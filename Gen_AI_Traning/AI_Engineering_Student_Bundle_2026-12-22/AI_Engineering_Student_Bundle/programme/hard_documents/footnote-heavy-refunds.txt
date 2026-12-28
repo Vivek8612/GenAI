@@ -1,0 +1,6 @@
+REFUND EXCEPTIONS
+
+Refunds are issued to the original method(1) within 5 working days(2).
+
+(1) except where the card has expired, in which case bank transfer applies
+(2) 10 working days for bank transfer, and 15 for international transfer

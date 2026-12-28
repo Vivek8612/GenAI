@@ -1,0 +1,13 @@
+{
+  "_source": "OpenAI and Anthropic pricing pages, standard tier, checked 25 November 2026",
+  "_unit": "USD per 1,000,000 tokens",
+  "_course_models": "gpt-4o-mini with an OpenAI key, claude-haiku-5-5 with a Claude key, BAAI/bge-small-en-v1.5 for embeddings",
+  "_retiring": "OpenAI shuts down gpt-4o-mini and gpt-4.1-mini on 14 January 2027. The course will announce the replacement and add its price here. Until then, use the course model",
+  "_claude_long_prompts": "claude-haiku-5-5 costs 0.10 and 0.50 for prompts up to 100,000 tokens, and 0.50 and 2.50 above that. Course prompts stay well under",
+  "gpt-4o-mini":             {"input": 0.15, "output": 0.60, "cached_input": 0.075},
+  "gpt-4.1-mini":            {"input": 0.40, "output": 1.60, "cached_input": 0.10},
+  "claude-haiku-5-5":        {"input": 0.10, "output": 0.50},
+  "claude-sonnet-5-5":       {"input": 2.00, "output": 10.00},
+  "text-embedding-3-small":  {"input": 0.02, "output": 0.0},
+  "BAAI/bge-small-en-v1.5":  {"input": 0.0, "output": 0.0}
+}

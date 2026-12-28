@@ -1,0 +1,18 @@
+# Your key lives here. Never commit it.
+.env
+
+# The environment uv builds. Rebuild it with: uv sync --locked
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated as you work: rebuild them rather than committing them
+**/index/
+**/faiss_index/
+**/chroma/
+**/extracted/
+**/logs/
+**/runs/*.tmp

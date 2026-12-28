@@ -1,0 +1,6 @@
+RETURNS / RETOUREN
+
+EN: Returns accepted within the standard window.
+DE: Ruecksendungen werden innerhalb des Standardzeitraums akzeptiert.
+EN: Damage must be reported within 7 days.
+DE: Schaeden muessen innerhalb von 7 Tagen gemeldet werden.

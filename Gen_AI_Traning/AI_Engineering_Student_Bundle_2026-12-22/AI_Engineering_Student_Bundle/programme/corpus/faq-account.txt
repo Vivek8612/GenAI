@@ -1,0 +1,11 @@
+Account FAQ
+===========
+
+Q: How do I reset my password?
+A: Use the forgotten password link on the sign in page.
+
+Q: How do I close my account?
+A: Contact support. Order records are retained for 7 years for tax purposes.
+
+Q: Can I have two accounts?
+A: One account per email address.
